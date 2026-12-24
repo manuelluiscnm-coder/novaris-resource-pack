@@ -1,0 +1,13 @@
+{
+  "providers": [
+    { "type": "bitmap", "file": "novaris:font/tags/trainer.png", "height": 9, "ascent": 8, "chars": ["\uE108"] },
+    { "type": "bitmap", "file": "novaris:font/tags/lunar.png", "height": 9, "ascent": 8, "chars": ["\uE100"] },
+    { "type": "bitmap", "file": "novaris:font/tags/solar.png", "height": 9, "ascent": 8, "chars": ["\uE101"] },
+    { "type": "bitmap", "file": "novaris:font/tags/nebula.png", "height": 9, "ascent": 8, "chars": ["\uE102"] },
+    { "type": "bitmap", "file": "novaris:font/tags/eclipse.png", "height": 9, "ascent": 8, "chars": ["\uE103"] },
+    { "type": "bitmap", "file": "novaris:font/tags/helper.png", "height": 9, "ascent": 8, "chars": ["\uE104"] },
+    { "type": "bitmap", "file": "novaris:font/tags/mod.png", "height": 9, "ascent": 8, "chars": ["\uE105"] },
+    { "type": "bitmap", "file": "novaris:font/tags/admin.png", "height": 9, "ascent": 8, "chars": ["\uE106"] },
+    { "type": "bitmap", "file": "novaris:font/tags/owner.png", "height": 9, "ascent": 8, "chars": ["\uE107"] }
+  ]
+}
