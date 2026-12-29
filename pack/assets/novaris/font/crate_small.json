@@ -1,0 +1,13 @@
+{
+ "providers": [
+  {
+   "type": "bitmap",
+   "file": "novaris:font/crate/small.png",
+   "height": 5,
+   "ascent": -44,
+   "chars": [
+    "0123456789.%"
+   ]
+  }
+ ]
+}

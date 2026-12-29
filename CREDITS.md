@@ -1,8 +1,8 @@
 # Credits
 
-## Pokémon skin
+## Pokémon skins
 
-Based on the Pikachu models and textures of **Cobblemon** by the **Cobblemon team (Cable MC)**.
+Based on the Pikachu models and textures and the Zorua texture of **Cobblemon** by the **Cobblemon team (Cable MC)**.
 
 - Original works: https://gitlab.com/cable-mc/cobblemon-assets
 - Mod: https://cobblemon.com
@@ -12,10 +12,11 @@ Based on the Pikachu models and textures of **Cobblemon** by the **Cobblemon tea
 
 - Textures: cheeks, ear tips, tail, tail base and back stripes repainted; new glow texture
 - Models (male and female): scarf with knot, two ends and a star added; new model names
+- Zorua, Astral Edition: the texture was repainted in new colours on the layout of the original; the model is used from the mod and is not included here
 - All other parts of the models and textures are unchanged
 
 The Cobblemon team has not reviewed or endorsed these changes.
 
-## Rank tags
+## Rank tags, Vote Crate, menus and icons
 
-Original pixel art by Cobblemon Novaris.
+Original pixel art and models by Cobblemon Novaris.

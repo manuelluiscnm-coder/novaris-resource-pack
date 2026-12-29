@@ -1,0 +1,7 @@
+{
+ "species":"cobblemon:zorua",
+ "order":2,
+ "variations":[
+   {"aspects":["novaris_astral"],"texture":"novaris:textures/pokemon/0570_zorua/astral.png"}
+ ]
+}

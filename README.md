@@ -2,8 +2,9 @@
 
 The server resource pack of the Minecraft server Cobblemon Novaris, for **Minecraft 1.21.1** (pack format 34).
 
-- Nine rank tags for chat and player list
-- A custom Pokémon skin (needs the mod Cobblemon)
+- Ten rank tags for chat and player list
+- The Vote Crate: chest model, title, menus and icons
+- Two custom Pokémon skins (need the mod Cobblemon)
 
 **Players do not have to install anything.** The server offers the pack when you join.
 

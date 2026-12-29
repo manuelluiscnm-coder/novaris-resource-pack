@@ -7,5 +7,6 @@
   "novaris.tag.helper": "%2$s",
   "novaris.tag.mod": "%2$s",
   "novaris.tag.admin": "%2$s",
-  "novaris.tag.owner": "%2$s"
+  "novaris.tag.owner": "%2$s",
+  "novaris.tag.voter": "%2$s"
 }

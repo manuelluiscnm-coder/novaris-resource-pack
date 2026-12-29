@@ -8,6 +8,7 @@
     { "type": "bitmap", "file": "novaris:font/tags/helper.png", "height": 9, "ascent": 8, "chars": ["\uE104"] },
     { "type": "bitmap", "file": "novaris:font/tags/mod.png", "height": 9, "ascent": 8, "chars": ["\uE105"] },
     { "type": "bitmap", "file": "novaris:font/tags/admin.png", "height": 9, "ascent": 8, "chars": ["\uE106"] },
-    { "type": "bitmap", "file": "novaris:font/tags/owner.png", "height": 9, "ascent": 8, "chars": ["\uE107"] }
+    { "type": "bitmap", "file": "novaris:font/tags/owner.png", "height": 9, "ascent": 8, "chars": ["\uE107"] },
+    { "type": "bitmap", "file": "novaris:font/tags/voter.png", "height": 9, "ascent": 8, "chars": ["\uE109"] }
   ]
 }

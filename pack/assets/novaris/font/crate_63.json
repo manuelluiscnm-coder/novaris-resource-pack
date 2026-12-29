@@ -1,0 +1,21 @@
+{
+ "providers": [
+  {
+   "type": "space",
+   "advances": {
+    " ": 4
+   }
+  },
+  {
+   "type": "bitmap",
+   "file": "novaris:font/crate/text.png",
+   "height": 8,
+   "ascent": -50,
+   "chars": [
+    "0123456789!%'+,-",
+    "./:?×ABCDEFGHIJK",
+    "LMNOPQRSTUVWXYZ\u0000"
+   ]
+  }
+ ]
+}

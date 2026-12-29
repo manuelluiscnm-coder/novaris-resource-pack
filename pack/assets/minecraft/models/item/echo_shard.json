@@ -1,0 +1,50 @@
+{
+ "parent": "minecraft:item/generated",
+ "textures": {
+  "layer0": "minecraft:item/echo_shard"
+ },
+ "overrides": [
+  {
+   "predicate": {
+    "custom_model_data": 712026
+   },
+   "model": "novaris:item/celestial"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 712027
+   },
+   "model": "novaris:item/echo_shard_default"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 712028
+   },
+   "model": "novaris:item/crate/astral_zorua"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 712029
+   },
+   "model": "novaris:item/crate/novacoin"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 712030
+   },
+   "model": "novaris:item/crate/vote_key"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 712031
+   },
+   "model": "novaris:item/crate/blank"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 712032
+   },
+   "model": "novaris:item/echo_shard_default"
+  }
+ ]
+}

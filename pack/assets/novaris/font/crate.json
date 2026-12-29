@@ -1,0 +1,97 @@
+{
+ "providers": [
+  {
+   "type": "space",
+   "advances": {
+    "": -1,
+    "": 1,
+    "": -2,
+    "": 2,
+    "": -4,
+    "": 4,
+    "": -8,
+    "": 8,
+    "": -16,
+    "": 16,
+    "": -32,
+    "": 32,
+    "": -64,
+    "": 64,
+    "": -128,
+    "": 128
+   }
+  },
+  {
+   "type": "bitmap",
+   "file": "novaris:font/crate/menu.png",
+   "height": 186,
+   "ascent": 13,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "novaris:font/crate/spin.png",
+   "height": 186,
+   "ascent": 13,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "novaris:font/crate/win.png",
+   "height": 186,
+   "ascent": 13,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "novaris:font/crate/plain.png",
+   "height": 18,
+   "ascent": -59,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "novaris:font/crate/open.png",
+   "height": 18,
+   "ascent": -59,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "novaris:font/crate/locked.png",
+   "height": 18,
+   "ascent": -59,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "novaris:font/crate/claim.png",
+   "height": 18,
+   "ascent": -59,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "novaris:item/crate/vote_key.png",
+   "height": 16,
+   "ascent": -6,
+   "chars": [
+    ""
+   ]
+  }
+ ]
+}
