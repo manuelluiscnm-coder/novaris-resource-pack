@@ -1,0 +1,8 @@
+{
+ "species": "cobblemon:lucario",
+ "order": 9,
+ "variations": [
+  {"aspects": ["novaris_ethereal", "mega"], "layers": [{"name":"novaris_glow","texture":"novaris:textures/pokemon/blank.png","emissive":true,"translucent":true}]},
+  {"aspects": ["novaris_ethereal", "mega_z"], "layers": [{"name":"novaris_glow","texture":"novaris:textures/pokemon/blank.png","emissive":true,"translucent":true}]}
+ ]
+}

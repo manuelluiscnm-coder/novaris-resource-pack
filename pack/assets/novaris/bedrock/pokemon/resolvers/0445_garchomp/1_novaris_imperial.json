@@ -1,0 +1,8 @@
+{
+ "species": "cobblemon:garchomp",
+ "order": 1,
+ "variations": [
+  {"aspects": ["novaris_imperial"], "poser": "cobblemon:garchomp", "model": "cobblemon:garchomp_male.geo", "texture": "novaris:textures/pokemon/0445_garchomp/imperial.png", "layers": [{"name":"novaris_glow","texture":"novaris:textures/pokemon/0445_garchomp/imperial_glow.png","emissive":true,"translucent":true}]},
+  {"aspects": ["novaris_imperial", "female"], "model": "cobblemon:garchomp_female.geo"}
+ ]
+}

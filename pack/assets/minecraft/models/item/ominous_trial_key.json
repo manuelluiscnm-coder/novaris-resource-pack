@@ -1,0 +1,5 @@
+{
+ "parent": "minecraft:item/generated",
+ "textures": {"layer0": "minecraft:item/ominous_trial_key"},
+ "overrides": [{"predicate": {"custom_model_data": 712040}, "model": "novaris:item/champion_crown"}]
+}

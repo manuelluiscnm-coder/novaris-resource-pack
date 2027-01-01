@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.2.0
+
+- Three Pokémon skins as rank rewards: Lucario (Ethereal Edition), Garchomp (Imperial Edition), Rayquaza (Sovereign Edition)
+- Champion Crown: item model and texture
+- Pictures for the Cosmetics app of the Rotom Phone
+- All files of 1.1.0 are still included, unchanged
+
 ## 1.1.0
 
 - New rank tag for voters
